@@ -1,0 +1,27 @@
+[
+  {
+    "id": "7f9ac984-8df7-43a4-86e9-2e20fff1e299",
+    "nombre": "Mesa",
+    "categoria": "living",
+    "precio": 40000,
+    "stock": 10,
+    "descripcion": "es una mesa"
+  },
+  {
+    "id": "fd674f8a-be5a-403f-8afe-0fb85edb4fe9",
+    "nombre": "Los gatos",
+    "email": "julian.dsafarios@example.com",
+    "rol": "modedsafasdfrador",
+    "pais": "Pesadafasdrú",
+    "fecha_registro": "2025-06-10",
+    "activo": true
+  },
+  {
+    "id": "c764e721-594c-494a-a1ae-5aed82925eb0",
+    "nombre": "Me23sa",
+    "categoria": "livi2ng",
+    "precio": 400020,
+    "stock": 120,
+    "descripcion": "es undasda mesa"
+  }
+]
